@@ -1,0 +1,8 @@
+# YOLO dataset config
+path: archive/Yolov7_video_stream/Yolov7_video_stream  # dataset root dir
+train: train/images  # train images (relative to 'path')
+val: test/images    # val images (relative to 'path') - 使用test作為驗證集
+
+# Classes
+nc: 1  # number of classes
+names: ['wally']  # class names
